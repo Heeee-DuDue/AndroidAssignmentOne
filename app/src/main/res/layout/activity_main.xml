@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 标题部分 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CampusLife"
+        android:textSize="40sp"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- 按钮网格 (2x2) -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:alignmentMode="alignBounds">
+
+        <!-- Facilities 按钮 -->
+        <ImageButton
+            android:id="@+id/btn_facilities"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:background="@drawable/button_selector"
+            android:src="@drawable/img_btn_facilities"
+            android:contentDescription="Facilities"
+            android:onClick="onTopicButtonClick"/>
+
+        <!-- Events 按钮 -->
+        <ImageButton
+            android:id="@+id/btn_events"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:background="@drawable/button_selector"
+            android:src="@drawable/img_btn_events"
+            android:contentDescription="Events"
+            android:onClick="onTopicButtonClick"/>
+
+        <!-- Clubs 按钮 -->
+        <ImageButton
+            android:id="@+id/btn_clubs"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:background="@drawable/button_selector"
+            android:src="@drawable/img_btn_clubs"
+            android:contentDescription="Clubs"
+            android:onClick="onTopicButtonClick"/>
+
+        <!-- Support 按钮 -->
+        <ImageButton
+            android:id="@+id/btn_support"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="8dp"
+            android:background="@drawable/button_selector"
+            android:src="@drawable/img_btn_support"
+            android:contentDescription="Support"
+            android:onClick="onTopicButtonClick"/>
+
+    </GridLayout>
+</LinearLayout>
